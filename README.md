@@ -4,7 +4,7 @@ A simple and responsive weather web application that provides real-time weather 
 
 ## 🚀 Live Demo
 
-👉 [WeatherNow - Live Demo]((https://weather-now-mauve-seven.vercel.app/))
+👉 [WeatherNow - Live Demo](https://weather-now-mauve-seven.vercel.app/)
 
 ## 📌 Features
 
